@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>小学校選びと塾投資が拓く「東大への道」シミュレーション</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Hiragino Kaku Gothic ProN', 'Meiryo', sans-serif;
+            background-color: #f8fafc;
+        }
+        .timeline-item {
+            position: relative;
+            padding-bottom: 2rem;
+            padding-left: 2.5rem;
+            border-left: 2px solid #e2e8f0;
+        }
+        .timeline-icon {
+            position: absolute;
+            left: -1rem;
+            top: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 2rem;
+            height: 2rem;
+            border-radius: 9999px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container mx-auto p-4 sm:p-6 md:p-8 max-w-6xl">
+        <!-- ヘッダー -->
+        <header class="text-center mb-12">
+            <h1 class="text-3xl md:text-4xl font-bold text-gray-800">小学校選びと塾投資が拓く「東大への道」</h1>
+            <p class="text-lg text-gray-600 mt-3">城星学園 vs 追手門学院 入学後シミュレーション</p>
+        </header>
+
+        <!-- 説明 -->
+        <div class="bg-white p-6 rounded-xl shadow-lg border-l-4 border-blue-500 mb-12">
+            <p class="text-gray-700 leading-relaxed">
+                このシミュレーションは、選択した小学校と塾への投資額（6年間総額）によって、お子様がどのような中高一貫校に進学し、最終的に<strong class="text-red-600">東京大学合格圏</strong>にどれだけ近づくかを可視化したものです。あくまで一般的な進学データと傾向に基づくモデルケースであり、お子様の個性や努力が最も重要であることをご理解の上、ご覧ください。
+            </p>
+        </div>
+        
+
+        <!-- シミュレーション本体 -->
+        <div class="grid md:grid-cols-2 gap-8 lg:gap-12">
+
+            <!-- 城星学園ルート -->
+            <div class="bg-white p-6 rounded-xl shadow-2xl border-t-4 border-pink-400">
+                <h2 class="text-2xl font-bold text-center mb-8 text-gray-800">
+                    <i class="fas fa-school text-pink-400"></i> 城星学園小学校 ルート
+                </h2>
+
+                <!-- 300万円コース -->
+                <div class="mb-10">
+                    <h3 class="text-xl font-semibold text-gray-700 p-3 bg-pink-100 rounded-lg">
+                        <i class="fas fa-coins text-yellow-500"></i> 塾投資【300万円】標準コース
+                    </h3>
+                    <div class="mt-6">
+                        <div class="timeline-item">
+                            <div class="timeline-icon bg-pink-200 text-pink-600"><i class="fas fa-child-reaching"></i></div>
+                            <h4 class="font-bold">小学校6年間</h4>
+                            <p class="text-sm text-gray-600">学校のハイレベルな授業と課題で基礎学力を徹底。小4から塾に通い、最難関中学受験に向けた応用力を養成。</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-icon bg-pink-200 text-pink-600"><i class="fas fa-user-graduate"></i></div>
+                            <h4 class="font-bold">中学受験</h4>
+                            <p class="text-sm text-gray-600">目標校：<strong class="text-pink-600">西大和学園、洛南、大阪星光学院</strong>など。学校全体が外部受験に向かう環境で、高いモチベーションを維持。</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-icon bg-pink-200 text-pink-600"><i class="fas fa-university"></i></div>
+                            <h4 class="font-bold">進学先の中高一貫校（例）</h4>
+                            <p class="font-bold text-lg">西大和学園中学校・高等学校</p>
+                            <p class="text-sm text-gray-600">全国トップクラスの進学校。東大・京大を目指す仲間と切磋琢磨する6年間。</p>
+                        </div>
+                        <div class="relative pt-4">
+                            <h4 class="font-bold mb-2">東大合格圏への到達度</h4>
+                            <div class="w-full bg-gray-200 rounded-full h-6">
+                                <div class="bg-gradient-to-r from-pink-400 to-red-500 h-6 rounded-full flex items-center justify-center text-white font-bold" style="width: 80%;">80%</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 800万円コース -->
+                <div>
+                    <h3 class="text-xl font-semibold text-gray-700 p-3 bg-pink-200 rounded-lg">
+                        <i class="fas fa-crown text-yellow-500"></i> 塾投資【800万円】最難関特化コース
+                    </h3>
+                    <div class="mt-6">
+                        <div class="timeline-item">
+                             <div class="timeline-icon bg-pink-300 text-pink-700"><i class="fas fa-rocket"></i></div>
+                            <h4 class="font-bold">小学校6年間</h4>
+                            <p class="text-sm text-gray-600">低学年から浜学園等の最上位クラスに在籍。学校と塾の相乗効果で、関西トップ層の学力を確立。</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-icon bg-pink-300 text-pink-700"><i class="fas fa-bullseye"></i></div>
+                            <h4 class="font-bold">中学受験</h4>
+                            <p class="text-sm text-gray-600">目標校：<strong class="text-pink-600">灘中学校</strong>。ほぼ全ての学習時間を灘中対策に投入。</p>
+                        </div>
+                        <div class="timeline-item">
+                             <div class="timeline-icon bg-pink-300 text-pink-700"><i class="fas fa-landmark"></i></div>
+                            <h4 class="font-bold">進学先の中高一貫校（例）</h4>
+                            <p class="font-bold text-lg">灘中学校・高等学校</p>
+                            <p class="text-sm text-gray-600">日本最難関。自由な校風の中で、知的好奇心をとことん追求できる最高の環境。</p>
+                        </div>
+                         <div class="relative pt-4">
+                            <h4 class="font-bold mb-2">東大合格圏への到達度</h4>
+                            <div class="w-full bg-gray-200 rounded-full h-6">
+                                <div class="bg-gradient-to-r from-pink-500 to-red-600 h-6 rounded-full flex items-center justify-center text-white font-bold" style="width: 95%;">95%</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 追手門学院ルート -->
+            <div class="bg-white p-6 rounded-xl shadow-2xl border-t-4 border-blue-400">
+                <h2 class="text-2xl font-bold text-center mb-8 text-gray-800">
+                    <i class="fas fa-school text-blue-400"></i> 追手門学院小学校 ルート
+                </h2>
+
+                 <!-- 300万円コース -->
+                <div class="mb-10">
+                    <h3 class="text-xl font-semibold text-gray-700 p-3 bg-blue-100 rounded-lg">
+                        <i class="fas fa-coins text-yellow-500"></i> 塾投資【300万円】標準コース
+                    </h3>
+                    <div class="mt-6">
+                        <div class="timeline-item">
+                            <div class="timeline-icon bg-blue-200 text-blue-600"><i class="fas fa-child-reaching"></i></div>
+                            <h4 class="font-bold">小学校6年間</h4>
+                            <p class="text-sm text-gray-600">先進的な探究学習と塾での受験対策を両立。幅広い興味と受験学力をバランス良く育成。</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-icon bg-blue-200 text-blue-600"><i class="fas fa-user-graduate"></i></div>
+                            <h4 class="font-bold">中学受験</h4>
+                            <p class="text-sm text-gray-600">目標校：<strong class="text-blue-600">西大和学園、高槻、大阪星光学院</strong>など。豊富な実績を基に、志望校を選択。</p>
+                        </div>
+                        <div class="timeline-item">
+                             <div class="timeline-icon bg-blue-200 text-blue-600"><i class="fas fa-university"></i></div>
+                            <h4 class="font-bold">進学先の中高一貫校（例）</h4>
+                            <p class="font-bold text-lg">西大和学園中学校・高等学校</p>
+                            <p class="text-sm text-gray-600">塾での努力が実り、最難関校へ。高い目標を持つ仲間と共に過ごす。</p>
+                        </div>
+                         <div class="relative pt-4">
+                            <h4 class="font-bold mb-2">東大合格圏への到達度</h4>
+                            <div class="w-full bg-gray-200 rounded-full h-6">
+                                <div class="bg-gradient-to-r from-blue-400 to-teal-500 h-6 rounded-full flex items-center justify-center text-white font-bold" style="width: 75%;">75%</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 800万円コース -->
+                <div>
+                    <h3 class="text-xl font-semibold text-gray-700 p-3 bg-blue-200 rounded-lg">
+                        <i class="fas fa-crown text-yellow-500"></i> 塾投資【800万円】最難関特化コース
+                    </h3>
+                     <div class="mt-6">
+                        <div class="timeline-item">
+                            <div class="timeline-icon bg-blue-300 text-blue-700"><i class="fas fa-rocket"></i></div>
+                            <h4 class="font-bold">小学校6年間</h4>
+                            <p class="text-sm text-gray-600">学校での学びを楽しみつつ、塾では関西トップ層と学力を競い合う。塾が学力形成の核となる。</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-icon bg-blue-300 text-blue-700"><i class="fas fa-bullseye"></i></div>
+                            <h4 class="font-bold">中学受験</h4>
+                            <p class="text-sm text-gray-600">目標校：<strong class="text-blue-600">灘中学校</strong>。塾の最上位コースで徹底的に対策し、最高峰に挑戦。</p>
+                        </div>
+                        <div class="timeline-item">
+                             <div class="timeline-icon bg-blue-300 text-blue-700"><i class="fas fa-landmark"></i></div>
+                            <h4 class="font-bold">進学先の中高一貫校（例）</h4>
+                            <p class="font-bold text-lg">灘中学校・高等学校</p>
+                            <p class="text-sm text-gray-600">塾での努力が最高の結果に。追手門から灘へという、少数精鋭の道を歩む。</p>
+                        </div>
+                         <div class="relative pt-4">
+                            <h4 class="font-bold mb-2">東大合格圏への到達度</h4>
+                            <div class="w-full bg-gray-200 rounded-full h-6">
+                                <div class="bg-gradient-to-r from-blue-500 to-teal-600 h-6 rounded-full flex items-center justify-center text-white font-bold" style="width: 95%;">95%</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 結論 -->
+        <div class="mt-12 bg-white p-6 rounded-xl shadow-lg border-t-4 border-gray-800">
+             <h2 class="text-2xl font-bold text-gray-800 text-center mb-4">
+                <i class="fas fa-lightbulb"></i> シミュレーションからの結論
+            </h2>
+            <div class="text-gray-700 leading-relaxed space-y-4">
+                <p>
+                    <strong class="text-red-600">1. 「塾への投資」が最終学歴を大きく左右する：</strong> 800万円の「最難関特化コース」は、どちらの小学校からでも日本最高峰の灘中学校を現実的な目標とします。灘に進学できれば、東大は極めて近い存在になります。
+                </p>
+                <p>
+                    <strong class="text-blue-600">2. 「小学校の環境」はプロセスの質を変える：</strong> 城星学園は、学校全体が最難関中学受験という一つの目標に向かうため、学習意欲の維持や情報共有の面で有利に働く可能性があります。一方、追手門学院は、バランスの取れた教育の中で、塾を駆使して外部受験を勝ち抜く強い意志が求められます。
+                </p>
+                <p class="font-bold text-center text-lg mt-6 bg-gray-100 p-4 rounded-lg">
+                    最終的に、<span class="text-red-500">多額の塾投資をすれば、どちらの小学校からでも東大への道は拓けます。</span>ご家庭の教育方針に合った小学校を選び、塾を戦略的に活用することが、お子様の可能性を最大限に引き出す鍵となるでしょう。
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
